@@ -1,0 +1,171 @@
+{
+ "run_id": "51943021959",
+ "generated_at": "2026-12-26T11:45:45Z",
+ "evaluated_at": "2026-12-26T11:45:37Z",
+ "code_version": {
+  "git_sha": "b4d4e5e213a52bdcfcc53aecd6a1a2e320d892ac",
+  "package": "0.2.2",
+  "parsers": {
+   "devpost_list": "devpost-list-2",
+   "detail": "detail-5"
+  }
+ },
+ "run_status": {
+  "run_status": "success",
+  "exit_code": 0,
+  "message": "all primary sources ok and complete",
+  "primary_sources": {
+   "devpost": "ok"
+  },
+  "last_complete_success": {
+   "devpost": "2026-12-26T11:45:37Z"
+  }
+ },
+ "briefs": [
+  "bf-1d0725981c69",
+  "bf-5248a09fb8e9",
+  "bf-666d209b7fe6"
+ ],
+ "files": [
+  {
+   "path": "briefs/bf-1d0725981c69.md",
+   "sha256": "2925d1a2c299e493bae3d02af648f646eb3290f7b7144fbfc056a1c055068084",
+   "bytes": 5612
+  },
+  {
+   "path": "briefs/bf-5248a09fb8e9.md",
+   "sha256": "c37d267f68874acb92960bce45c43b1817de16c64a223e8c5c19f82aef2acca5",
+   "bytes": 5791
+  },
+  {
+   "path": "briefs/bf-666d209b7fe6.md",
+   "sha256": "0bafbeec296ba167e8db305713d43a8bf7ff4eb5c093b31193ad4065e5606b93",
+   "bytes": 5974
+  },
+  {
+   "path": "metrics.json",
+   "sha256": "a3c7d9fce00901d1e49f70d1c31ff015cf496da8080b5a4c03b7d2dc1e092ecb",
+   "bytes": 5463
+  },
+  {
+   "path": "opportunities.csv",
+   "sha256": "88325b1eed829c863879e70c0cca166a1803e40cf03940e1cc515f6059eb2c1d",
+   "bytes": 95000
+  },
+  {
+   "path": "opportunities.json",
+   "sha256": "34fdcaa57205f9e0bf77be40e27b042a6a0034a8f5d3b26da0d6600ff9c9fe66",
+   "bytes": 4899864
+  },
+  {
+   "path": "prompts/bf-1d0725981c69.claude-prompt.md",
+   "sha256": "1d45bb11e159b258cb1d7315618fa9d0d8d928e9d59cc37ca5ca925ac7d0a843",
+   "bytes": 2300
+  },
+  {
+   "path": "prompts/bf-5248a09fb8e9.claude-prompt.md",
+   "sha256": "d68b29a6e452c20fcd7ed3f6921cdeb18e260c81f5478a668700cc372994bf8e",
+   "bytes": 2320
+  },
+  {
+   "path": "prompts/bf-666d209b7fe6.claude-prompt.md",
+   "sha256": "389f833e45b9c5330b16d936420f6f66bda4011de7db641ae0aa0e970b55beaa",
+   "bytes": 2367
+  },
+  {
+   "path": "ranking.json",
+   "sha256": "9da99a08450a9264667be3f19cfadcd4ce6fda86a99e95ba0c16621c019c9dcd",
+   "bytes": 19145
+  },
+  {
+   "path": "report.html",
+   "sha256": "386cea2338edbb507398f67b81c4e4e6f8ad4a937affff1431fa83b985e75dd5",
+   "bytes": 62069
+  },
+  {
+   "path": "status.json",
+   "sha256": "206b76b44600788e86ca25a10bc3b3bb216c36c7c1fa79e7e261bb1b4fc61bd6",
+   "bytes": 208
+  }
+ ],
+ "source_runs": {
+  "devpost": {
+   "source": "devpost",
+   "started_at": "2026-12-26T11:45:37Z",
+   "finished_at": "2026-12-26T11:45:37Z",
+   "status": "ok",
+   "http_status": 200,
+   "n_records": 45,
+   "complete": 1,
+   "requests": 3,
+   "error": ""
+  },
+  "manual": {
+   "source": "manual",
+   "started_at": "2026-12-26T11:45:37Z",
+   "finished_at": "2026-12-26T11:45:37Z",
+   "status": "ok",
+   "http_status": null,
+   "n_records": 0,
+   "complete": 1,
+   "requests": 0,
+   "error": ""
+  },
+  "superteam_earn": {
+   "source": "superteam_earn",
+   "started_at": "2026-12-26T11:45:37Z",
+   "finished_at": "2026-12-26T11:45:37Z",
+   "status": "unsupported",
+   "http_status": null,
+   "n_records": 0,
+   "complete": 0,
+   "requests": 0,
+   "error": "Account creation is forbidden by the task constraints; robots.txt allows page crawling but no public documented read API exists, and HTML scraping was not assessed. Use manual intake instead."
+  },
+  "dorahacks": {
+   "source": "dorahacks",
+   "started_at": "2026-12-26T11:45:37Z",
+   "finished_at": "2026-12-26T11:45:37Z",
+   "status": "manual_review",
+   "http_status": null,
+   "n_records": 0,
+   "complete": 0,
+   "requests": 0,
+   "error": "Not assessed in this iteration: robots.txt/terms/API not verified. Add listings via manual intake."
+  },
+  "gitcoin": {
+   "source": "gitcoin",
+   "started_at": "2026-12-26T11:45:37Z",
+   "finished_at": "2026-12-26T11:45:37Z",
+   "status": "manual_review",
+   "http_status": null,
+   "n_records": 0,
+   "complete": 0,
+   "requests": 0,
+   "error": "Not assessed in this iteration. Add listings via manual intake."
+  },
+  "colosseum": {
+   "source": "colosseum",
+   "started_at": "2026-12-26T11:45:37Z",
+   "finished_at": "2026-12-26T11:45:37Z",
+   "status": "manual_review",
+   "http_status": null,
+   "n_records": 0,
+   "complete": 0,
+   "requests": 0,
+   "error": "Not assessed in this iteration. Add listings via manual intake."
+  },
+  "devpost_detail": {
+   "source": "devpost_detail",
+   "started_at": "2026-12-26T11:45:37Z",
+   "finished_at": "2026-12-26T11:45:37Z",
+   "status": "blocked",
+   "http_status": null,
+   "n_records": 0,
+   "complete": 0,
+   "requests": 5,
+   "error": "https://nebiusaibuilderhackathon.devpost.com/rules: HTTP 403; host answered 401/403 (or robots denied): remaining pages skipped this run, not bypassed"
+  }
+ },
+ "complete": true
+}
